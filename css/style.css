@@ -155,37 +155,50 @@ main {
   }
 }
 
-.container{
-  max-width:1000px;
-  margin:50px auto;
-  display:grid;
-  flex-direction:column; 
-  align-items:center;
-  gap:40px;
-  padding:0 20px;
+.col-md-10 {
+  display: flex;
+  justify-content: center;
+}
+
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
 }
 
 .about-card{
-  background:#37373791;
-  padding:20px 30px;
-  border-radius:25px;
-  box-shadow:0 10px 30px rgba(0,0,0,0.5);
-  display:flex;          
-  align-items:center;
+  background:#37373791; 
+  border-radius:50px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.5);        
+  margin: 0 auto;
+  display:flex;
   gap:25px;
-  max-width:750px;
+  align-items:center;
+  max-width:600px;
+  margin: 0 auto;
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+@media(max-width:768px){
+  .about-card{
+    flex-direction: column;
+    text-align:center;
+  }
 }
 
 .about-card .text{
   text-align:left;
   line-height:1.6;
-  max-width:500px;
+  max-width:400px;
+   margin: 0 auto;
   text-align: justify;
   text-justify:inter-word;
 }
 
 .about-card img{
-  width:30%;
+  width:200px;
   border-radius:8px;
   margin-top:5px;
 }
@@ -255,9 +268,17 @@ main {
   margin-bottom: 20px;
 }
 
-table {
-  border-collapse: collapse;
-  margin-bottom: 30px;
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.col-md-4 {
+  transition: 0.3s;
+}
+
+.col-md-4:hover {
+  transform: translateY(-5px);
 }
 
 th, td {
@@ -303,12 +324,13 @@ th {
   margin-bottom: 10px;
 }
 
-.contact-banner{
-  width:100%;
-  transform: scale(1.5);
-  max-width:600px;
-  display:block;
-  margin-top: 30px;
+
+.contact-banner {
+  display: block;
+  margin: 40px auto;
+  max-width: 500px;   
+  width: auto;        
+  transform: none;
 }
 
 .contact-info{
@@ -333,6 +355,13 @@ th {
 .next:hover, .back:hover {
   background: rgba(255,255,255,0.25);
   transform: translateX(0) scale(1.1);
+}
+
+.next {
+  background: black;
+  border-radius: 50%;
+  padding: 10px 15px;
+  color: white;
 }
 
 @media(max-width:768px){
